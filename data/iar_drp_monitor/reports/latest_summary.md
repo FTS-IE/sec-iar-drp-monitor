@@ -1,12 +1,12 @@
-# IAR DRP Change Summary: 20261222T202503Z
+# IAR DRP Change Summary: 20261223T195752Z
 
 ## Source
-- Current source file: `IA_INDVL_Feed_12_22_2026.xml.zip`
-- Source URL: https://reports.adviserinfo.sec.gov/reports/CompilationReports/IA_INDVL_Feed_12_22_2026.xml.zip
-- Retrieved at: 2026-12-22T20:25:03+00:00
-- XML generated date: 2026-12-22
+- Current source file: `IA_INDVL_Feed_12_23_2026.xml.zip`
+- Source URL: https://reports.adviserinfo.sec.gov/reports/CompilationReports/IA_INDVL_Feed_12_23_2026.xml.zip
+- Retrieved at: 2026-12-23T19:57:52+00:00
+- XML generated date: 2026-12-23
 - XML files parsed from ZIP: 20
-- SHA-256: `7e542b87fdb2cae7eb35455f86caab52384c712f75f6fb0df8c2d143ba7ae057`
+- SHA-256: `32baf2465b082a5bdadae01f8cd098d565a3d4938e048a89a3018e3b9e53129c`
 
 ## Scope And Method
 - Scope: Registered Investment Adviser Representative compilation feed only.
@@ -15,34 +15,36 @@
 - Reporting caution: a DRP flag is a disclosure signal in the source feed, not an independent finding that misconduct occurred.
 
 ## Current Run Counts
-- Representatives parsed: 445,750
-- DRP occurrence rows parsed: 60,163
-- Representatives with at least one DRP flag: 60,163
+- Representatives parsed: 445,862
+- DRP occurrence rows parsed: 60,167
+- Representatives with at least one DRP flag: 60,167
 
 ## Changes Since Previous Run
-- Previous run: `20261221T220340Z`
-- Total reported changes: 159
+- Previous run: `20261222T202503Z`
+- Total reported changes: 123
 - Change CSV: `data/iar_drp_monitor/reports/latest_drp_changes.csv`
 
 ### Change Types
-- current_employer_changed: 70
-- representative_removed_from_feed: 26
-- drp_count_changed: 22
-- drp_category_added: 19
-- new_representative_with_drp: 14
+- current_employer_changed: 62
+- drp_count_changed: 17
+- representative_removed_from_feed: 13
+- drp_category_added: 13
+- new_representative_with_drp: 10
 - drp_category_removed: 8
 
 ### Changed Categories
-- current_employer: 70
-- any_drp: 40
-- drp_count: 22
-- has_customer_complaint: 10
-- has_criminal: 6
-- has_judgment: 6
-- has_bankrupt: 5
+- current_employer: 62
+- any_drp: 23
+- drp_count: 17
+- has_judgment: 7
+- has_customer_complaint: 6
+- has_bankrupt: 4
+- has_criminal: 2
+- has_termination: 1
+- has_reg_action: 1
 
 ## Output Files
-- Representatives CSV: `data/iar_drp_monitor/processed/20261222T202503Z_representatives.csv`
-- DRP occurrence CSV: `data/iar_drp_monitor/processed/20261222T202503Z_drps.csv`
+- Representatives CSV: `data/iar_drp_monitor/processed/20261223T195752Z_representatives.csv`
+- DRP occurrence CSV: `data/iar_drp_monitor/processed/20261223T195752Z_drps.csv`
 - Rollup CSV: `data/iar_drp_monitor/processed/latest_drp_rollup.csv.gz`
 - Change CSV: `data/iar_drp_monitor/reports/latest_drp_changes.csv`
